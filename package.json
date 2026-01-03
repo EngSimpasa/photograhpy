@@ -1,0 +1,24 @@
+{
+  "name": "lenscraft-photography",
+  "version": "1.0.0",
+  "description": "A premium, modern, and highly visual website for a professional photographer offering services across multiple photography niches including weddings, portraits, fashion, events, commercial, product, lifestyle, and creative photography.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "npx serve src",
+    "dev": "npx serve src -l 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "photography",
+    "portfolio",
+    "website",
+    "responsive",
+    "modern",
+    "professional"
+  ],
+  "author": "LensCraft Photography",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
